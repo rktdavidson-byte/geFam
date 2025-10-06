@@ -1,0 +1,8 @@
+{
+  "appId": "com.rinvo.app",
+  "appName": "RinVo",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
